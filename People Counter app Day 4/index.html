@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>People counter App</title>
+<link rel="icon" href="Assets/Fav-icon.png" type="image/png">
+<link rel="stylesheet" href="Style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main >
+        <div class="main-container">
+            <div class="Header-Subtext">
+                <h1 class="headerText">My Passenger app</h1>
+                <h2 class="subText">Hey,lets count some passengers</h2>
+            </div>
+
+   <div class="Counter-card">
+            <div class="Datetime-Container">
+                    <div class="Date-Container">
+                    <svg width="16" height="16" aria-hidden="true">
+                        <use href="assets/calendar_month.svg"></use>
+                    </svg>
+                    <p class="textDate">30 Jan 2026</p>
+                    </div>
+
+                <div class="timeContainer">
+                    <svg width="14" height="14" aria-hidden="true">
+                        <use href="assets/time.svg"></use>
+                    </svg>
+                    <p class="textTime">10:30 AM</p>
+                </div>
+         </div>
+
+            <div class="PassengerTextNumber-allButtonsContainer">
+                    <div class="PassengerText-Number">
+                        <p class="passengerValue" id="valuenumber">0</p>
+                        <p class="passengerSubtext">Total passengers</p>
+                    </div>
+
+                    <div class="allButtonsContainer">  
+                        
+
+                        <button aria-label="Plus" class="saveButton" onclick=" save()">
+                            <svg width="24" height="24" aria-hidden="true">
+                                <use href="assets/save_2.svg"></use>
+                        </svg>
+                        </button>
+
+                        <div class="plus-minusButton">
+                              <button aria-label="Plus" class="minusButton" onclick="decrement()">
+                                <svg width="24" height="24" aria-hidden="true">
+                                    <use href="assets/minimize.svg"></use>
+                                </svg>
+                            </button>
+
+                            <button aria-label="Plus" class="plusButton" onclick=" increment() ">
+                                <svg width="24" height="24" aria-hidden="true">
+                                    <use href="assets/add.svg"></use>
+                            </svg>
+                        </button>
+
+                          
+                        </div>
+
+                    </div>
+            </div>
+   </div>
+    </main>
+    <script src="index.js"></script>
+</body>

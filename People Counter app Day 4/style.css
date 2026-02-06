@@ -1,0 +1,280 @@
+body{
+    background-color: #FAFAFA;
+    margin:  0px;
+    padding-top: 180px;
+   
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+
+}
+
+.main-container{
+    display: flex;
+    width: fit-content;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.Counter-card {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 20px;
+    border-radius: 32px ;
+    background: #1E1E1E;
+
+    box-shadow: 0 0 40.8px 0 rgba(255, 255, 255, 0.08) inset, 0 131px 37px 0
+    rgba(107, 107, 107, 0.00), 0 84px 34px 0 rgba(107, 107, 107, 0.01),
+    0 47px 28px 0 rgba(107, 107, 107, 0.05), 0 21px 21px 0
+    rgba(107, 107, 107, 0.09), 0 5px 12px 0 rgba(107, 107, 107, 0.10);
+    width: max-content;  /* hug children horizontally */
+    height: max-content; /* hug children vertically */
+}
+
+.Header-Subtext{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    align-self: stretch;
+}
+
+.headerText{
+    color: #4F4F4F;
+    text-align: center;
+    font-family: Geist;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 150%; /* 24px */
+    letter-spacing: -0.1px;
+    margin: 0px;
+}
+
+.subText{
+    width: 207px;
+    color:#9E9E9E;
+    text-align: center;
+    font-family: Geist;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%; /* 21px */
+     margin: 0px;
+}
+
+
+
+.Datetime-Container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.Date-Container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+    margin: 0px;
+}
+
+.textDate{
+    color: var(--Grey-400, #818181);
+    text-align: center;
+
+    /* Paragraph/S */
+    font-family: Geist;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%; /* 21px */
+    margin: 0px;
+}
+
+.timeContainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4px;
+    margin: 0px;
+}
+
+.textTime{
+    color: var(--Grey-500, #636363);
+    text-align: center;
+
+    /* Paragraph/Ms */
+    font-family: Geist;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%; /* 19.5px */
+    margin: 0px;
+}
+
+.PassengerTextNumber-allButtonsContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    align-self: stretch;
+    boxbox-sizing: border-box;
+    margin: 0px;
+}
+
+.PassengerText-Number{
+    display: flex;
+    width: 269px;
+    height: 162px;
+    padding: 24px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    align-self: stretch;
+    border-radius: 16px;
+    border: 1px solid #282828;
+}
+
+
+
+.passengerValue{
+    align-self: stretch;
+    color: #9E9E9E;
+    text-align: center;
+    font-family: Geist;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 52px; /* 81.25% */
+    letter-spacing: -1px;
+    margin: 0px;
+}
+
+.passengerSubtext{
+    color:  #818181 ;
+    text-align: center;
+
+    /* Sub Header/XL */
+    font-family: Geist;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 150%; /* 27px */
+    letter-spacing: -0.1px;
+    margin: 0px;
+
+}
+
+.allButtonsContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.plusButton{
+    display: flex;
+    padding: 4px 8px;
+    align-items: center;
+    gap: 4px;
+    border-radius: 8px;
+    background:  #FCFCFD;
+    border: none;
+    /* The Secret Sauce: Smooth timing */
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+}
+
+.plusButton:hover{
+   display: flex;
+    padding: 4px 8px;
+    align-items: center;
+    gap: 4px;
+    border-radius: 8px;
+    border: none;
+    background:  #ededed;
+    /* The Secret Sauce: Smooth timing */
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+}
+
+.plusButton:active {
+    display: flex;
+    padding: 4px 8px;
+    align-items: center;
+    gap: 4px;
+    border-radius: 8px;
+    border: none;
+    background:  #ededed;
+    /* The Secret Sauce: Smooth timing */
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+    transform: translateY(-2px); /* Subtle lift */ 
+    transform: translateY(2px); /* Moves it down */
+    box-shadow: 0 2px 0 #1a1a1a; /* Shrinks the shadow to look "pressed" */
+    }
+
+.plus-minusButton{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-direction: row;
+}
+
+.minusButton{
+    display: flex;
+    padding: 4px 8px;
+    align-items: center;
+    gap: 4px;
+    border-radius: 8px;
+    background: #282828;
+    border: none;}
+
+.minusButton:hover{
+    display: flex;
+    padding: 4px 8px;
+    align-items: center;
+    gap: 4px;
+    border-radius: 8px;
+    background: #363636;
+    border: none;
+    }
+
+
+.saveButton{
+display: flex;
+width: 40px;
+padding: 4px 4px 4px 3px;
+justify-content: center;
+align-items: center;
+gap: 4px;
+border-radius: 8px;
+border: 1px solid  #282828 ;
+background: none;
+}
+
+.saveButton:hover{
+display: flex;
+width: 40px;
+padding: 4px 4px 4px 3px;
+justify-content: center;
+align-items: center;
+gap: 4px;
+border-radius: 8px;
+border: 1px solid  #282828 ;
+background: #282828;
+}
